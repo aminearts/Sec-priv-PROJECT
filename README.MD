@@ -39,7 +39,7 @@ The program models a communication process, counts the transferred values and es
 
 ```text
 project 7/
-├── project.py    # Simulation entry point
+├── project-7.py    # Simulation entry point
 └── README.MD     # Project documentation
 ```
 
