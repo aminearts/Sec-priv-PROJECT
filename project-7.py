@@ -134,3 +134,10 @@ if __name__ == "__main__":
     for ls in [1, 5, 20, 100]:
         r = run_experiment(n_patients=1000, rounds=10, local_steps=ls)
         print(f"{ls:>12}{r['acc_fed']:>15.1%}{r['acc_central']:>19.1%}{r['fed_numbers']:>14,}")
+
+    print("\nLIMITATIONS")
+    print("- Transfer is simulated by counting numbers, not real network traffic.")
+    print("- Data is synthetic; real hospital data is messier.")
+    print("- Model is tiny (5 weights); larger models change the cost balance.")
+    print("- No privacy attacks, encryption or differential privacy are modeled.")
+    print("- Results come from one random seed; repeat runs for reliability.")
