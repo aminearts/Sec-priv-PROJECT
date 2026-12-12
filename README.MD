@@ -116,3 +116,4 @@ Centralized learning generally requires less federated communication, while fede
 |---|---|
 | BOUKELKOUL | Mohamed Amine |
 | SBAI | Hacen |
+| TALBI | Khadidja |
